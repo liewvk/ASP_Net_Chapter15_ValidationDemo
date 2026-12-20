@@ -1,0 +1,15 @@
+﻿@model CustomerConfirmation
+<h1>Registration Preview</h1>
+<div class="alert alert-success">
+    Your information passed validation.
+</div>
+<dl>
+    <dt>Customer</dt>
+    <dd>@Model.FullName</dd>
+    <dt>Membership plan</dt>
+    <dd>@Model.Plan</dd>
+    <dt>Fee</dt>
+    <dd>$ @Model.Fee.ToString("F2")</dd>
+</dl>
+<p>No payment or permanent registration was made.</p>
+<a asp-action="Index">Start again</a>
